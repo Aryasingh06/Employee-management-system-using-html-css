@@ -59,3 +59,5 @@ Possible upgrades:
 # Conclusion
 This project demonstrates the implementation of a basic Employee Management System using frontend technologies.
 It helps in understanding JavaScript objects, array methods, dynamic UI rendering, and DOM manipulation concepts.
+# output
+![output](images/employee.png)
